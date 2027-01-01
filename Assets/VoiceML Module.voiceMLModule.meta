@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/c4476cfd-1ef4-4707-814f-4c4ec604f9df>
+  ImportedAssetIds:
+    VoiceMLModule: !<reference> e22e46b8-3ac2-469a-9b57-cef6d9d8f550
+  ImporterName: VoiceMLModuleImporter
+  PrimaryAsset: !<reference> e22e46b8-3ac2-469a-9b57-cef6d9d8f550
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

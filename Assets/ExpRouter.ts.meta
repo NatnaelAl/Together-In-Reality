@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/224c1995-d017-48b7-961a-81e592f4b783>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 855a9262-f0b4-4079-b933-fd0fffe1de2b
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 855a9262-f0b4-4079-b933-fd0fffe1de2b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> b3ed3ee5-2280-427b-9a2b-064dd7f54f04
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/b3ed3ee5-2280-427b-9a2b-064dd7f54f04>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: fbd60d6f-eac6-4be3-b390-b033b50a13ce
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    riddlerExperienceObject: false
+    roleManager: false
+    solverExperienceObject: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - roleManager: !<MappingBased.AssignableType> 00000000-0000-0000-0000-000000000000
+      riddlerExperienceObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      solverExperienceObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType roleManager
+    - // @input SceneObject riddlerExperienceObject
+    - // @input SceneObject solverExperienceObject

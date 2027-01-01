@@ -1,0 +1,9 @@
+# Lens Studio generated / per-user editor state
+Cache/
+PluginsUserPreferences/
+Workspaces/
+*.esproj.*.lock
+
+# OS
+.DS_Store
+Thumbs.db

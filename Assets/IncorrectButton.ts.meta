@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/ece0b5ce-84f0-47a6-b81e-2396faba0b4f>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 43e4339f-04f9-4416-9586-8d938961149e
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 43e4339f-04f9-4416-9586-8d938961149e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> c565ea42-610c-4b07-8a38-a3bfdd9a9162
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/c565ea42-610c-4b07-8a38-a3bfdd9a9162>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 9a58ffda-85ce-42b9-812a-ed4af385c84a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    interactable: false
+    quizManager: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - interactable: !<MappingBased.AssignableType> 00000000-0000-0000-0000-000000000000
+      quizManager: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType interactable {"hint":"The Interactable component on this button."}'
+    - '// @input AssignableType_1 quizManager {"hint":"The QuizManager script component."}'

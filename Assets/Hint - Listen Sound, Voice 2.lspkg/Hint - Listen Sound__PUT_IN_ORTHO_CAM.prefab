@@ -1,0 +1,196 @@
+- !<ObjectPrefab/7ba6b30a-b4e5-4221-a586-003c15e3142c>
+  PackagePath: ""
+  objects:
+    - !<own> 8f877bf3-8537-4076-8049-afcaf8ff6aad
+  LazyLoading: false
+  RetainAssets: true
+- !<ScreenTransform/07722ab9-6749-4452-afe1-61b2dd6a5525>
+  PrefabRemaps:
+    []
+  Name: Screen Transform
+  Enabled: true
+  IsAdvanced: false
+  Constraints:
+    pinToLeft: false
+    pinToTop: false
+    pinToRight: false
+    pinToBottom: false
+    fixedWidth: false
+    fixedHeight: false
+    deactivatedFixedSprite: false
+    deactivatedFixedPivot: false
+  Pivot: {x: 0.000000, y: 0.000000}
+  Transform:
+    position: {x: 0.000000, y: 0.000000, z: -1.000000}
+    rotation: {x: 0.000000, y: -0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  RawMode: true
+  ForceBasic: true
+  Anchor:
+    left: -1.000000
+    bottom: -1.000000
+    right: 1.000000
+    top: 1.000000
+  Offset:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000
+- !<Image/0ca18503-4d0f-470a-a719-fd37dc9ada43>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 30
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e3c2cf22-36c8-42ed-b5b7-af545797ff81
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/78485b67-2a9f-49fc-b329-2956df9f45d2>
+  PrefabRemaps:
+    []
+  Name: VisualDemonstration
+  Enabled: true
+  ScriptAsset: !<reference> f705ac27-bd04-41fe-8cf3-6d3f651318bf
+  ScriptInputsDefault:
+    autostart: true
+    showType: true
+    appearDelay: true
+    repeatCount: true
+    advanced: true
+    disableHiding: true
+    hideOnCapture: true
+    hideOnCameraSwitch: true
+    eventCallbacks: true
+    callbackType: true
+    onVisualDemonstrationStartBehaviors: true
+    onVisualDemonstrationFinishBehaviors: true
+    onVisualDemonstrationStartCustomTriggers: true
+    onVisualDemonstrationFinishCustomTriggers: true
+    customFunctionScript: true
+    onVisualDemonstrationStartFunctions: true
+    onVisualDemonstrationFinishFunctions: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      autostart: true
+      visualDemonstration: !<reference.BaseMeshVisual> 0ca18503-4d0f-470a-a719-fd37dc9ada43
+      showType: 2
+      appearDelay: !<float> 0.000000
+      appearDuration: !<float> 0.000000
+      screenDuration: !<float> 4.000000
+      disappearDuration: 0.300000
+      repeatCount: 3
+      advanced: false
+      disableHiding: false
+      showOnce: true
+      hideOnCapture: true
+      hideOnCameraSwitch: true
+      eventCallbacks: false
+      callbackType: 0
+      onVisualDemonstrationStartBehaviors: !<reference.ScriptComponent[]>
+        []
+      onVisualDemonstrationFinishBehaviors: !<reference.ScriptComponent[]>
+        []
+      onVisualDemonstrationStartCustomTriggers: !<string[]>
+        []
+      onVisualDemonstrationFinishCustomTriggers: !<string[]>
+        []
+      customFunctionScript: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      onVisualDemonstrationStartFunctions: !<string[]>
+        []
+      onVisualDemonstrationFinishFunctions: !<string[]>
+        []
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/8f877bf3-8537-4076-8049-afcaf8ff6aad>
+  PrefabRemaps:
+    - 07722ab9-6749-4452-afe1-61b2dd6a5525: 07722ab9-6749-4452-501e-9e4d2295aada
+    - 0ca18503-4d0f-470a-a719-fd37dc9ada43: 0ca18503-4d0f-470a-58e6-02c8236525bc
+    - 78485b67-2a9f-49fc-b329-2956df9f45d2: 78485b67-2a9f-49fc-4cd6-d6a92060ba2d
+    - 8f877bf3-8537-4076-8049-afcaf8ff6aad: 8f877bf3-8537-4076-7fb6-503507009552
+    - a208a8d3-c795-4909-a1c2-c85e82e7cab1: a208a8d3-c795-4909-5e3d-37a17d18354e
+    - bcd8fd02-624b-4b33-9f02-8bb6ad0799fc: bcd8fd02-624b-4b33-60fd-744952f86603
+    - d12313fd-09b8-47b3-9194-2b2c61517bd1: d12313fd-09b8-47b3-6e6b-d4d39eae842e
+  Name: Hint - Listen Sound
+  Enabled: true
+  Layers: 1048576
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -1.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a208a8d3-c795-4909-a1c2-c85e82e7cab1
+  Components:
+    - !<own> bcd8fd02-624b-4b33-9f02-8bb6ad0799fc
+    - !<own> 07722ab9-6749-4452-afe1-61b2dd6a5525
+- !<SceneObject/a208a8d3-c795-4909-a1c2-c85e82e7cab1>
+  PrefabRemaps:
+    []
+  Name: Audio Search
+  Enabled: true
+  Layers: 1048576
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.145821, y: -0.588013, z: -80.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d12313fd-09b8-47b3-9194-2b2c61517bd1
+    - !<own> 78485b67-2a9f-49fc-b329-2956df9f45d2
+    - !<own> 0ca18503-4d0f-470a-a719-fd37dc9ada43
+- !<ScreenRegionComponent/bcd8fd02-624b-4b33-9f02-8bb6ad0799fc>
+  PrefabRemaps:
+    []
+  Name: Screen Region
+  Enabled: true
+  ScreenRegionType: FullFrame
+  ResizeWithKeyboard: false
+- !<ScreenTransform/d12313fd-09b8-47b3-9194-2b2c61517bd1>
+  PrefabRemaps:
+    []
+  Name: Screen Transform
+  Enabled: true
+  IsAdvanced: false
+  Constraints:
+    pinToLeft: false
+    pinToTop: false
+    pinToRight: false
+    pinToBottom: false
+    fixedWidth: false
+    fixedHeight: false
+    deactivatedFixedSprite: false
+    deactivatedFixedPivot: false
+  Pivot: {x: 0.000000, y: 0.000000}
+  Transform:
+    position: {x: -0.145821, y: -0.588013, z: -80.000000}
+    rotation: {x: 0.000000, y: -0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  RawMode: true
+  ForceBasic: true
+  Anchor:
+    left: -0.700398
+    bottom: -0.237499
+    right: 0.646218
+    top: 0.119896
+  Offset:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000

@@ -1,0 +1,48 @@
+- !<AssetImportMetadata/5d1d3f3f-3c0f-4c41-83f9-e08c805c9406>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> fb28b5bf-2bb6-4820-a7ab-f7ad14179331
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> fb28b5bf-2bb6-4820-a7ab-f7ad14179331
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> c7fbdbd8-cf86-4803-9577-93bc5a4feaff
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/c7fbdbd8-cf86-4803-9577-93bc5a4feaff>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 8d720f4f-2a3e-4790-917c-02b8c8384fbe
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    pinchInteractable: false
+    textObjects: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - pinchInteractable: !<MappingBased.AssignableType> 00000000-0000-0000-0000-000000000000
+      textObjects: !<reference.SceneObject[]>
+        []
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType pinchInteractable {"hint":"Link the Interactable component from your PinchButtonCapsule object."}'
+    - '// @input SceneObject[] textObjects = {} {"hint":"Drag your Text, Text1, Text2, etc. Scene Objects here in order."}'

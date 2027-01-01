@@ -1,0 +1,51 @@
+- !<AssetImportMetadata/34a5ae79-d498-4c95-a2ba-7f1c4caaee97>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 3af74c0e-0049-4571-a08f-d4e427a4ded8
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 3af74c0e-0049-4571-a08f-d4e427a4ded8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 9723e363-5df2-4503-be5f-623df4696375
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/9723e363-5df2-4503-be5f-623df4696375>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 496005d8-5175-42b3-96aa-97715b339196
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    allButtons: false
+    messageText: false
+    messageTextObject: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - allButtons: !<reference.SceneObject[]>
+        []
+      messageTextObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      messageText: "Are you sure? Try again"
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject[] allButtons = {} {"hint":"Drag all PinchButtonCapsule objects here."}'
+    - "// @input SceneObject messageTextObject {\"hint\":\"The Screen Text object for the 'Are you sure?' message. Must be initially disabled.\"}"
+    - '// @input string messageText = "Are you sure? Try again" {"hint":"The text content of the message."}'

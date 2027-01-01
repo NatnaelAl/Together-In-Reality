@@ -1,0 +1,19 @@
+- !<AnimationLayer/95bc73f9-0f01-4b87-bc5f-105337774f37>
+  PackagePath: ""
+  BlendMode: Additive
+  ScaleMode: Multiply
+  Positions:
+    []
+  Rotations:
+    []
+  Scales:
+    []
+  VertexCacheAnimations:
+    []
+  Visibilities:
+    - time: 0.000000
+      value: 1
+    - time: 1.000000
+      value: 1
+  BlendShapeAnimations:
+    {}

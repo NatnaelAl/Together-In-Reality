@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/9bed6768-cfac-426f-a563-63e4a977092a>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 3beb784c-41e7-4270-860f-c14da78b5176
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 3beb784c-41e7-4270-860f-c14da78b5176
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 118469f8-7ab8-4622-9ffd-d9cdf265e194
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/118469f8-7ab8-4622-9ffd-d9cdf265e194>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: ac00e78c-61b9-4fdc-a530-582c41d1b2da
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    requiredRole: false
+    roleManager: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - requiredRole: Riddler
+      roleManager: !<MappingBased.AssignableType> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string requiredRole = "Riddler"'
+    - // @input AssignableType roleManager

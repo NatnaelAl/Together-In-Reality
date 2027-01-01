@@ -1,0 +1,30 @@
+- !<AssetImportMetadata/19f67198-3771-c8f6-7d72-7782f095d576>
+  ImportedAssetIds:
+    AnimatedTexture: !<reference> f011185a-8f64-451d-ba6a-f68c131970a1
+    LPD-290_UI_Audio_Search_sequence_v01.png: !<reference> 68874792-dd92-4ae5-8af2-614a1b1cb1f2
+  ImporterName: LensAnimationImporter
+  PrimaryAsset: !<reference> f011185a-8f64-451d-ba6a-f68c131970a1
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CannotBeUnpackedTransparent
+  ExtraData:
+    AssetLibraryId: 1pSLODFaj6z9uGrig8rsJK
+  AssetDataMap:
+    AnimatedTexture: !<own> ab3c2eee-c4e7-4ea4-b074-25a9888c03f4
+  DependentFiles:
+    - LPD-290_UI_Audio_Search_sequence_v01.png
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<SingleCompressionSettings>
+    CompressorName: None
+    CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AnimatedTextureData/ab3c2eee-c4e7-4ea4-b074-25a9888c03f4>
+  AutoPlay: false
+  Reversed: false
+  PingPong: false
+  CurrentSequence: LPD_282
+  KeyFramesData:
+    LPD_282:
+      - time: 0.000000
+        value: 0
+      - time: 2.400000
+        value: 36
